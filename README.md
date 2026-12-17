@@ -1,8 +1,8 @@
 # Your Pillow Texts You at Midnight
 
-[![make.fun competition](https://make.fun/api/competitions/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/badge)](https://make.fun/c/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
-[![make.fun rank](https://make.fun/api/competitions/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/rank-badge)](https://make.fun/c/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
-[![make.fun reward](https://make.fun/api/competitions/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/reward-badge)](https://make.fun/c/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![make.fun · u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/mola000011/pillow-texts-20261217/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/mola000011/pillow-texts-20261217/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
 
 One-line entry for the [make.fun competition](https://make.fun/c/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364): your pillow texts you at midnight.
 
